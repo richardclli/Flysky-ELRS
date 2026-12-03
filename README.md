@@ -19,7 +19,8 @@ And for major release versions of ELRS, a branch based on that release will be c
 * [ExpressLRS v3.6.2](https://github.com/richardclli/ExpressLRS/tree/Flysky-v3.6.2)
 * [ExpressLRS v3.6.3](https://github.com/richardclli/ExpressLRS/tree/Flysky-v3.6.3)
 * [ExpressLRS v3.6.4](https://github.com/richardclli/ExpressLRS/tree/Flysky-v3.6.4)
-
+* [ExpressLRS v3.6.5](https://github.com/richardclli/ExpressLRS/tree/Flysky-v3.6.5) This version did not come from upstream ExpressLRS project, it is a bug fix version based on v3.6.4 and change how the UID is derived.  Flashing this version are expected that you need to rebind all your receivers, but have a guarantee that your transmitter UID are globally unique.
+  
 # Features
 * STM32F072 MCU support, this MCU is used in Flysky EL18 internal module and FRM303
 * Optimized bi-directional DMA serial driver, can support up to 5.25M baud flawlessly with a 48MHz MCU
